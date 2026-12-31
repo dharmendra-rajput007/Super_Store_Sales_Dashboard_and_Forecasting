@@ -116,8 +116,8 @@ The dashboard helps identify key business performance indicators, understand cus
 
 **Dharmendra Rajput**
 
-Data Analyst | Power BI | SQL | Python | Excel
+Aspiring Data Analyst | Power BI | SQL | Python | Excel
 
 - **LinkedIn:** [dharmendra-rajput007](https://www.linkedin.com/in/dharmendra-rajput007/)
-- **GitHub:** [dharmendra-rajput007](https://github.com/dharmendra-rajput007/)
+- **GitHub:** [dharmendra-rajput007](https://github.com/dharmendra-rajput007)
 - **Portfolio:** [Visit My Portfolio](https://dharmendra-rajput007.github.io/Porfolio-website/)
