@@ -120,4 +120,4 @@ Aspiring Data Analyst | Power BI | SQL | Python | Excel
 
 - **LinkedIn:** [dharmendra-rajput007](https://www.linkedin.com/in/dharmendra-rajput007/)
 - **GitHub:** [dharmendra-rajput007](https://github.com/dharmendra-rajput007)
-- **Portfolio:** [Visit My Portfolio](https://dharmendra-rajput007.github.io/Porfolio-website/)
+- **Portfolio:** [Visit My Portfolio](https://dharmendra-rajput007.github.io/Portfolio_website/)
